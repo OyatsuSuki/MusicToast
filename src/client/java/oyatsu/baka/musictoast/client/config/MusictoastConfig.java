@@ -19,7 +19,6 @@ public class MusictoastConfig {
 
     public static MusictoastConfig INSTANCE = new MusictoastConfig();
 
-    // [修改] 移除了 implements SelectionListEntry.Translatable
     public enum MonitoringMode {
         VISIBLE_ONLY("config.musictoast.mode.visible"),
         ALL_WINDOWS("config.musictoast.mode.background"),
@@ -31,13 +30,11 @@ public class MusictoastConfig {
             this.translationKey = translationKey;
         }
 
-        // 保留此方法供内部逻辑使用
         public Text getText() {
             return Text.translatable(translationKey);
         }
     }
 
-    // [修改] 移除了 implements SelectionListEntry.Translatable
     public enum NotificationStyle {
         TOAST("config.musictoast.style.toast"),
         SYSTEM("config.musictoast.style.system"),

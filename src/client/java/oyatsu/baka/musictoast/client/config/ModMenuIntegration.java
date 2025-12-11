@@ -24,7 +24,6 @@ public class ModMenuIntegration implements ModMenuApi {
             ConfigCategory general = builder.getOrCreateCategory(Text.translatable("config.musictoast.category.general"));
             ConfigEntryBuilder entryBuilder = builder.entryBuilder();
 
-            // 监听模式
             general.addEntry(entryBuilder.startEnumSelector(
                             Text.translatable("config.musictoast.mode"),
                             MusictoastConfig.MonitoringMode.class,
@@ -32,12 +31,10 @@ public class ModMenuIntegration implements ModMenuApi {
                     )
                     .setDefaultValue(MusictoastConfig.MonitoringMode.VISIBLE_ONLY)
                     .setTooltip(Text.translatable("config.musictoast.mode.tooltip"))
-                    // [修改] 手动设置枚举名称转换器，因为我们移除了接口
                     .setEnumNameProvider(e -> ((MusictoastConfig.MonitoringMode) e).getText())
                     .setSaveConsumer(newValue -> MusictoastConfig.INSTANCE.mode = newValue)
                     .build());
 
-            // 通知样式
             general.addEntry(entryBuilder.startEnumSelector(
                             Text.translatable("config.musictoast.style"),
                             MusictoastConfig.NotificationStyle.class,
@@ -45,13 +42,9 @@ public class ModMenuIntegration implements ModMenuApi {
                     )
                     .setDefaultValue(MusictoastConfig.NotificationStyle.TOAST)
                     .setTooltip(Text.translatable("config.musictoast.style.tooltip"))
-                    // [修改] 手动设置枚举名称转换器
                     .setEnumNameProvider(e -> ((MusictoastConfig.NotificationStyle) e).getText())
                     .setSaveConsumer(newValue -> MusictoastConfig.INSTANCE.notificationStyle = newValue)
                     .build());
-
-            // ... 后续代码保持不变，直接复制之前的即可 ...
-            // 为了完整性，我把剩下的也贴上
 
             List<AbstractConfigListEntry> actionBarEntries = new ArrayList<>();
             actionBarEntries.add(entryBuilder.startColorField(

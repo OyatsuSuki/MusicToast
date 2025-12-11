@@ -5,7 +5,11 @@
   "name": "MusicToast",
   "description": "Show 'Now Playing' notifications from external music players inside Minecraft.",
   "authors": ["Oyatsu"],
-  "contact": {},
+  "contact": {
+    "homepage": "https://github.com/OyatsuSuki",
+    "sources": "https://github.com/OyatsuSuki/MusicToast",
+    "issues": "https://github.com/OyatsuSuki/MusicToast/issues"
+  },
   "license": "MIT",
   "icon": "assets/musictoast/icon.png",
   "environment": "client",
