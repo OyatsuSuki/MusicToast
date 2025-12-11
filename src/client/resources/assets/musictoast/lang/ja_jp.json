@@ -1,0 +1,42 @@
+{
+  "config.musictoast.title": "Music Toast 設定",
+  "config.musictoast.category.general": "一般設定",
+
+  "config.musictoast.category.actionbar_settings": "ホットバースタイル設定",
+  "config.musictoast.category.actionbar_settings.tooltip": "クリックで展開/折りたたみ。\n通知の表示方法が［ホットバー上］の時のみ有効です。",
+
+  "config.musictoast.mode": "監視モード",
+  "config.musictoast.mode.tooltip": "音楽プレーヤーの検出方法を選択します：\n[表示中のウィンドウのみ]：推奨。デスクトップに表示されているアプリのみ検出します。\n[すべてのウィンドウ]：トレイやバックグラウンドに最小化されたアプリも検出します。\n[無効]：Modの機能を完全に停止します。",
+  "config.musictoast.mode.visible": "表示中のウィンドウのみ",
+  "config.musictoast.mode.background": "すべてのウィンドウ (バックグラウンド含む)",
+  "config.musictoast.mode.disabled": "無効",
+
+  "config.musictoast.style": "通知の表示方法",
+  "config.musictoast.style.tooltip": "音楽通知の表示方法を選択します:\n[トースト]：バニラと同じ左上からのスライド表示。\n[システム通知]：実績解放のような白いポップアップ。\n[字幕]：右下の字幕欄を使用（字幕を有効にする必要があります）。\n[アクションバー]：ホットバー上のテキスト。",
+  "config.musictoast.style.toast": "トースト（デフォルト）",
+  "config.musictoast.style.system": "システム通知",
+  "config.musictoast.style.advancement": "進捗スタイル",
+  "config.musictoast.style.actionbar": "ホットバー上",
+
+  "config.musictoast.color.title": "ホットバー上のタイトルの色",
+  "config.musictoast.color.artist": "ホットバー上の作者名の色",
+  "config.musictoast.color.tooltip": "通知の表示方法が［ホットバー上］の時のみ有効です。",
+
+  "config.musictoast.overlap": "バニラ音楽との重複を許可",
+  "config.musictoast.overlap.tooltip": "［オン］の場合、バニラの音楽が再生中でも通知を表示します。\n［オフ］の場合、バニラ音楽の音量が 0 より大きい時は通知を表示しません。",
+
+  "config.musictoast.separator": "タイトル区切り文字",
+  "config.musictoast.separator.tooltip": "音楽タイトルを識別するための文字列。\nほとんどのプレーヤーは ' - ' (スペース-ハイフン-スペース) を使用します。\nウィンドウタイトルにこの文字が含まれている場合のみ、再生中とみなされます。",
+
+  "config.musictoast.ignore": "タイトルの除外ワード一覧",
+  "config.musictoast.ignore.tooltip": "検出されたタイトルにこれらの文字が含まれている場合、自動的に削除されます。\nブラウザのタイトル末尾（例：「 - Google Chrome」）を消す用途によく使われます。",
+
+  "config.musictoast.ignore_regex": "除外リスト (正規表現)",
+  "config.musictoast.ignore_regex.tooltip": "上級者向け。Java正規表現を使用してタイトルの一部を削除します。\n例：'\\s*\\(.*\\)' は末尾の括弧とその内容を削除します。\n構文エラーの場合、エラーログが出力されます。",
+
+  "config.musictoast.debug": "デバッグモード",
+  "config.musictoast.debug.tooltip": "有効にすると、検出された元のウィンドウタイトルをゲームログに出力します。\n問題がある場合のみ使用してください。ログが大量に出力される可能性があります。",
+
+  "config.musictoast.processes": "監視プロセスリスト",
+  "config.musictoast.processes.tooltip": "[+] をクリックして行を追加し、空の行をクリックしてプロセス名を入力してください（例：cloudmusic.exe）。\nNetease Cloud Music, Spotifyなどに対応しています。"
+}

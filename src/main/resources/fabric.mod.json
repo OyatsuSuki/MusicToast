@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "musictoast",
+  "version": "${version}",
+  "name": "MusicToast",
+  "description": "Show 'Now Playing' notifications from external music players inside Minecraft.",
+  "authors": ["Oyatsu"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/musictoast/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "oyatsu.baka.musictoast.client.MusictoastDataGenerator"
+    ],
+    "client": [
+      "oyatsu.baka.musictoast.client.MusictoastClient"
+    ],
+    "main": [
+      "oyatsu.baka.musictoast.Musictoast"
+    ],
+    "modmenu": [
+      "oyatsu.baka.musictoast.client.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "musictoast.mixins.json",
+    {
+      "config": "musictoast.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "fabric": "*",
+    "minecraft": ">=1.21.6"
+  },
+  "suggests": {
+    "cloth-config": "*",
+    "modmenu": "*"
+  }
+}

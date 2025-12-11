@@ -1,0 +1,43 @@
+{
+  "config.musictoast.title": "Music Toast Config",
+  "config.musictoast.category.general": "General",
+
+  "config.musictoast.category.actionbar_settings": "Action Bar Style Settings",
+  "config.musictoast.category.actionbar_settings.tooltip": "Click to expand/collapse.\nThese settings only apply when the notification style is set to [Above Hotbar].",
+
+  "config.musictoast.mode": "Detection Mode",
+  "config.musictoast.mode.tooltip": "Choose how to detect music players:\n[Visible Only]: Recommended. Only detects windows visible on desktop.\n[All Windows]: Includes minimized-to-tray/background apps.\n[Disabled]: Completely disable the mod.",
+  "config.musictoast.mode.visible": "Visible Only",
+  "config.musictoast.mode.background": "All Windows (Background)",
+  "config.musictoast.mode.disabled": "Disabled",
+
+  "config.musictoast.style": "Notification Style",
+  "config.musictoast.style.tooltip": "Choose how music notifications are shown:\n[Toast]: Slides in from the top-left like vanilla.\n[System]: White popup similar to advancement notifications.\n[Subtitles]: Uses the subtitle box at the bottom-right (requires Subtitles to be enabled).\n[Action Bar]: Text above the hotbar.",
+  "config.musictoast.style.toast": "Toast (Default)",
+  "config.musictoast.style.system": "System Notification",
+  "config.musictoast.style.advancement": "Advancement Style",
+  "config.musictoast.style.actionbar": "Above Hotbar",
+
+  "config.musictoast.color.title": "Action Bar Title Color",
+  "config.musictoast.color.artist": "Action Bar Artist Color",
+  "config.musictoast.color.tooltip": "Only applies when the notification style is set to [Above Hotbar].",
+
+  "config.musictoast.overlap": "Allow Overlapping with Music",
+  "config.musictoast.overlap.tooltip": "If [On], the mod will show notifications even when Minecraft is playing background music.\nIf [Off], the mod stays silent whenever the vanilla music volume is above 0.",
+
+
+  "config.musictoast.separator": "Title Separator",
+  "config.musictoast.separator.tooltip": "The characters used to identify music titles.\nMost players use ' - ' (space-dash-space).\nThe mod only considers it playing if the window title contains this.",
+
+  "config.musictoast.ignore": "Title Ignore List",
+  "config.musictoast.ignore.tooltip": "Any characters listed here will be removed from detected titles.\nUseful for trimming browser title suffixes (e.g. \" - Google Chrome\").",
+
+  "config.musictoast.ignore_regex": "Ignore List (Regex)",
+  "config.musictoast.ignore_regex.tooltip": "Advanced. Use Java Regular Expressions to remove parts of the title.\nExample: '\\s*\\(.*\\)' removes brackets at the end.\nInvalid patterns will log errors to the console.",
+
+  "config.musictoast.debug": "Debug Mode",
+  "config.musictoast.debug.tooltip": "When enabled, detected raw window titles will be printed to the game log.\nEnable only for troubleshooting, as it may spam the log.",
+
+  "config.musictoast.processes": "Monitored Processes",
+  "config.musictoast.processes.tooltip": "Click [+] to add a new line, then click the empty line to type the process name (e.g., cloudmusic.exe).\nSupports Spotify, Netease Music, etc."
+}

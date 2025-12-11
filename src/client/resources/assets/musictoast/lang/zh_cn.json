@@ -1,0 +1,42 @@
+{
+  "config.musictoast.title": "Music Toast 配置",
+  "config.musictoast.category.general": "常规设置",
+
+  "config.musictoast.category.actionbar_settings": "快捷栏样式设置",
+  "config.musictoast.category.actionbar_settings.tooltip": "点此展开/折叠。\n仅当通知样式选择 [快捷栏上方] 时，以下设置才会生效。",
+
+  "config.musictoast.mode": "监听模式",
+  "config.musictoast.mode.tooltip": "选择模组如何检测音乐播放器：\n[仅可见窗口]：默认推荐。仅检测桌面可见的程序，性能最好。\n[所有窗口]：包含最小化到托盘/后台的程序。\n[禁用]：完全关闭模组功能。",
+  "config.musictoast.mode.visible": "仅可见窗口",
+  "config.musictoast.mode.background": "所有窗口 (含后台)",
+  "config.musictoast.mode.disabled": "禁用模组",
+
+  "config.musictoast.style": "通知样式",
+  "config.musictoast.style.tooltip": "选择音乐提示的显示方式：\n[弹窗]：原版左上角滑入样式。\n[系统通知]：简单的白色弹窗 (使用叹号图标)。\n[进度样式]：仿照成就解锁的样式 (使用唱片图标)。\n[快捷栏]：物品栏上方文字 (支持颜色自定义)。",
+  "config.musictoast.style.toast": "弹窗 (默认)",
+  "config.musictoast.style.system": "系统通知",
+  "config.musictoast.style.advancement": "进度样式",
+  "config.musictoast.style.actionbar": "快捷栏上方",
+
+  "config.musictoast.color.title": "快捷栏标题颜色",
+  "config.musictoast.color.artist": "快捷栏作者颜色",
+  "config.musictoast.color.tooltip": "仅在通知样式选择 [快捷栏上方] 时生效。",
+
+  "config.musictoast.overlap": "允许与原版音乐重叠",
+  "config.musictoast.overlap.tooltip": "如果是 [开启]，即使原版 Minecraft 正在播放背景音乐，本模组也会显示弹窗。\n如果是 [关闭]，当原版音乐音量大于 0 时，本模组将保持静默。",
+
+  "config.musictoast.separator": "标题分隔符",
+  "config.musictoast.separator.tooltip": "用于识别音乐标题的特征字符。\n绝大多数播放器使用 ' - ' (空格-横杠-空格)。",
+
+  "config.musictoast.ignore": "标题屏蔽词列表",
+  "config.musictoast.ignore.tooltip": "检测到的标题中包含这些字符时，会自动将其删除。\n常用于去除浏览器标题后缀 (如 ' - Google Chrome')。",
+
+  "config.musictoast.ignore_regex": "屏蔽词列表 (正则)",
+  "config.musictoast.ignore_regex.tooltip": "高级选项。使用 Java 正则表达式匹配并移除标题内容。\n例如：'\\s*\\(.*\\)' 可去除末尾括号及内容。\n若格式错误，错误信息将显示在游戏日志中。",
+
+  "config.musictoast.debug": "调试模式",
+  "config.musictoast.debug.tooltip": "开启后，会在游戏日志中打印检测到的原始窗口标题。\n仅在遇到问题时开启，否则会刷屏。",
+
+  "config.musictoast.processes": "监听进程列表",
+  "config.musictoast.processes.tooltip": "点击 [+] 添加新行，然后点击新出现的空行输入进程名（如 cloudmusic.exe）。"
+}
